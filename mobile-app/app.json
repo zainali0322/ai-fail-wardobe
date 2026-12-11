@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "AI Wardrobe",
+    "slug": "ai-wardrobe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Choose a garment photo to add it to your wardrobe."
+      }
+    },
+    "android": {
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a garment photo to add it to your wardrobe."
+        }
+      ]
+    ]
+  }
+}

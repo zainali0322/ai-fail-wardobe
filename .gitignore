@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+venv/
+node_modules/
+.expo/
+dist/
+build/
+models/*.onnx
+backend/models/*.onnx
+.DS_Store
+.vscode/
